@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>أسعار الرحلات | Travel Is Live</title>
+  <style>
+    body {
+    font-family: 'Cairo';
+    margin: 0;
+    background-color: #d8dfe7;
+    color: #333;
+}
+
+header {
+    background-color: #92b8e4;
+    color: white;
+    padding: 20px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+
+
+    /* عنوان الصفحة */
+    .title {
+      text-align: center;
+      font-size: 36px;
+      margin: 40px 0 10px;
+      color: #4b6e83;
+    }
+
+    /* جدول الأسعار */
+    table {
+      width: 70%;
+      margin: auto;
+      border-collapse: collapse;
+      background-color: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    th {
+      background-color: #5f8ca3;
+      color: white;
+      font-size: 22px;
+      padding: 14px;
+    }
+
+    td {
+      padding: 12px;
+      font-size: 20px;
+      color: #333;
+      border-bottom: 1px solid #ddd;
+    }
+
+    tr:hover {
+      background-color: #f1f7fb;
+    }
+
+    /* شريط الخصم */
+    .offer {
+      background-color: #6c95aa;
+      text-align: center;
+      padding: 15px;
+      margin: 60px 100px;
+      border-radius: 8px;
+    }
+
+    .offer marquee {
+      font-size: 22px;
+      color: #fff;
+    }
+
+    /* الفوتر */
+    footer {
+      background-color: #4b6e83;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    .social-icons img {
+      width: 28px;
+      margin: 0 8px;
+      vertical-align: middle;
+      transition: 0.3s;
+    }
+
+    .social-icons img:hover {
+      transform: scale(1.2);
+    }
+
+    .rights {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #dbe5ea;
+    }
+  </style>
+</head>
+
+<body>
+<header>
+        <select>
+            <option>USD</option>
+            <option>EUR</option>
+            <option>SAR</option>
+        </select>
+        <button onclick="location.href='login.HTML'" style="background-color:white;color:#4A90E2;border:none;border-radius:5px;">تسجيل الدخول</button>
+   
+        <h1 onclick="location.href='travelislive.html'">TRAVEL IS LIVE</h1>
+                <h3>استمتع برحلتك الحلم 🌍</h3>
+
+    <marquee direction="left" style="font-size:20px;">السفر حياة — اكتشف العالم مع Travel Is Live</marquee>
+    </header>
+
+  <h2 class="title">أسعار الرحلات</h2>
+
+  <table>
+    <tr>
+      <th>الوجهة</th>
+      <th>السعر ابتداءً من</th>
+    </tr>
+    <tr>
+      <td>الرياض → لندن</td>
+      <td>1200 ر.س</td>
+    </tr>
+    <tr>
+      <td>لندن → باريس</td>
+      <td>800 ر.س</td>
+    </tr>
+    <tr>
+      <td>نيويورك → طوكيو</td>
+      <td>3000 ر.س</td>
+    </tr>
+    <tr>
+      <td>طوكيو → اليونان</td>
+      <td>2500 ر.س</td>
+    </tr>
+  </table>
+
+  <div class="offer">
+    <marquee onmouseover="this.stop()" onmouseout="this.start()">خصم 25% للمستخدم الجديد 🎉</marquee>
+  </div>
+
+  <footer>
+    <div class="social-icons">
+      <img src="icons/instagram.png" alt="Instagram">
+      <img src="icons/whatsapp.png" alt="WhatsApp">
+      <img src="icons/tiktok.png" alt="TikTok">
+      <img src="icons/email.png" alt="Email">
+    </div>
+    <div class="rights">© 2025 Travel Is Live — جميع الحقوق محفوظة</div>
+  </footer>
+
+</body>
+</html>

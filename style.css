@@ -1,0 +1,155 @@
+/* styles.css */
+:root{
+  --primary:#659EC7;
+  --dark:#2b3d50;
+  --muted:#666;
+  --bg:#f7f9fb;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+  direction: rtl;
+  line-height:1.5;
+}
+
+/* Container */
+.container{
+  max-width:1100px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+/* Header */
+.header{
+  background: linear-gradient(90deg, var(--primary), #4c89b2);
+  color:#fff;
+  padding:24px;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+}
+.header .brand{
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+.header img.logo{ width:140px; height:auto; border-radius:8px; object-fit:cover; }
+.header h1{ margin:0; font-size:20px; letter-spacing:1px; }
+
+/* Search */
+.search-bar{
+  display:flex;
+  justify-content:center;
+  margin:18px 0;
+}
+.search-bar input[type="text"]{
+  padding:10px 12px;
+  width:60%;
+  max-width:520px;
+  border:1px solid #d6e6f2;
+  border-radius:8px 0 0 8px;
+  outline:none;
+}
+.search-bar button{
+  padding:10px 16px;
+  border:none;
+  border-radius:0 8px 8px 0;
+  background:var(--primary);
+  color:#fff;
+  cursor:pointer;
+}
+
+/* marquee-like gallery fallback */
+.gallery{
+  display:flex;
+  gap:14px;
+  overflow-x:auto;
+  padding:12px 0;
+}
+.gallery img{
+  width:260px;
+  height:380px;
+  object-fit:cover;
+  border-radius:8px;
+  flex:0 0 auto;
+}
+
+/* Featured hotels */
+.section-title{
+  text-align:center;
+  color:var(--dark);
+  font-size:28px;
+  margin:28px 0 8px;
+}
+.featured-hotels{
+  display:flex;
+  justify-content:center;
+  gap:28px;
+  flex-wrap:wrap;
+}
+.hotel-card{ text-align:center; }
+.hotel-card img{ width:300px; height:450px; border-radius:8px; }
+
+/* Payment & CTA */
+.call-to-action{
+  text-align:center;
+  margin:30px 0;
+}
+.link-prices{
+  color:#483d8b;
+  text-decoration:none;
+  font-size:20px;
+  font-weight:700;
+}
+
+/* Payment list */
+.payment{
+  max-width:700px;
+  margin:18px auto;
+  background:#fff;
+  border-radius:8px;
+  padding:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* Footer */
+.site-footer{
+  background:#1f2a35;
+  color:#fff;
+  padding:24px 16px;
+  margin-top:40px;
+}
+.site-footer .container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.footer-left{ font-size:14px; }
+.footer-social a{
+  display:inline-block;
+  margin-left:8px;
+  padding:10px 14px;
+  border-radius:6px;
+  text-decoration:none;
+  color:#fff;
+  font-weight:600;
+}
+.insta{ background:#cd5c5c; }
+.mail{ background:#c0c0c0; color:#222; }
+.whats{ background:#25D366; color:#fff; }
+.tiktok{ background:#000; }
+
+/* Responsive */
+@media (max-width:720px){
+  .header{ flex-direction:column; text-align:center; gap:12px; }
+  .search-bar input { width:70%; }
+  .site-footer .container{ flex-direction:column; text-align:center; }
+}
